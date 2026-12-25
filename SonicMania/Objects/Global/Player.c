@@ -3716,7 +3716,7 @@ void Player_Action_TallJump(void)
             self->nextAirState     = Player_State_TallJump;
             self->state            = Player_State_TallJump;
             Player_State_Air();
-            Player_State_TallJump(self);
+            Player_State_TallJump();
         }
     }
 }
