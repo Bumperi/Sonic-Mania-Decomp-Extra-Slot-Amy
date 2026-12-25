@@ -3721,7 +3721,7 @@ void Player_Action_TallJump(void)
     }
 }
 
-void Player_State_TallJump(EntityPlayer *player)
+void Player_State_TallJump(void)
 {
     RSDK_THIS(Player);
     Player_State_Air();
